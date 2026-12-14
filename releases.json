@@ -2,6 +2,10 @@
   "schemaVersion": 1,
   "releases": {
     "win32": null,
-    "darwin": null
+    "darwin": {
+      "version": "1.0.0-beta.1",
+      "build": 1,
+      "notes": "First macOS Early Access release of PADSERVER for Apple silicon and Intel Macs."
+    }
   }
 }
