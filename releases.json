@@ -1,7 +1,11 @@
 {
   "schemaVersion": 1,
   "releases": {
-    "win32": null,
+    "win32": {
+      "version": "1.0.0-beta.1",
+      "build": 1,
+      "notes": "First Windows x64 Early Access release of PADSERVER."
+    },
     "darwin": {
       "version": "1.0.0-beta.1",
       "build": 1,
